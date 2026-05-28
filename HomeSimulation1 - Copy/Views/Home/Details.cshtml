@@ -1,0 +1,12 @@
+﻿@model Employee
+<div>
+    <div>
+     <h2>@Model.Name @Model.Surname</h2>
+    </div>
+    <div>
+        <img height="200px" width="200px" src="~/uploads/employees/@Model.ImageUrl" />
+    </div>
+    <div>
+        <p>@Model.Position.Name</p>
+    </div>
+</div>

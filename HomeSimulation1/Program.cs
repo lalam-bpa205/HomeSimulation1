@@ -32,7 +32,7 @@ namespace HomeSimulation1
 
             var app = builder.Build();
             app.MapControllerRoute(
-                name: "ares",
+                name: "areas",
                 pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}"
                 );
             app.MapControllerRoute(
